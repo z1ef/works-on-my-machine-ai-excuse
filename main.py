@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "It works on my machine because my machine has the .env I never "
-    "committed, the cache I warmed by hand, and a database I started "
-    "at 3 a.m. and never stopped — your machine, tragically, only has the code."
+    "I patched the auth library inside node_modules by hand back in March "
+    "and never told package.json, so the README says 'works on my "
+    "machine' — anything longer would be a signed confession."
 )
 
 
